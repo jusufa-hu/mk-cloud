@@ -1,5 +1,8 @@
 import axios from "axios";
 
-export default axios.create({
-  baseURL: "https://mk-cloud-production.up.railway.app",
+const api = axios.create({
+  baseURL:
+    import.meta.env.VITE_API_URL ||
+    "https://mk-cloud-production.up.railway.app",
 });
+
